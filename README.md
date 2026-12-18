@@ -14,7 +14,7 @@ Lietuviškos dokumentacijos, repozitorijų aprašymų (`README.md`, `DEPLOY.md`,
 
 ## Greitas startas A: Gemini aplikacija (Skills: `.zip` įkėlimas)
 
-1. Atsisiųskite paruoštą archyvą `lithuanian-docs-gemini-app.zip` (iš GitHub Releases) arba sugeneruokite jį lokaliai:
+1. Atsisiųskite paruoštą archyvą `lithuanian-docs-gemini-app.zip` ([iš GitHub Releases](https://github.com/alx-data/lithuanian-docs-agent/releases/latest)) arba sugeneruokite jį lokaliai:
    ```bash
    python scripts/build_gemini_skill.py --zip
    ```
