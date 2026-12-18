@@ -4,7 +4,7 @@ Gemini aplikacija (`gemini.google.com`) palaiko atvirą `SKILL.md` įgūdžių s
 
 ## Įdiegimas (3 žingsniai)
 
-1. Atsisiųskite paruoštą archyvą `lithuanian-docs-gemini-app.zip` (iš GitHub Releases) **arba** sugeneruokite jį lokaliai:
+1. Atsisiųskite paruoštą archyvą `lithuanian-docs-gemini-app.zip` ([iš GitHub Releases](https://github.com/alx-data/lithuanian-docs-agent/releases/latest)) **arba** sugeneruokite jį lokaliai:
    ```bash
    python scripts/build_gemini_skill.py --zip
    ```
