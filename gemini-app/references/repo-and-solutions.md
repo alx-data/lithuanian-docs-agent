@@ -1,0 +1,44 @@
+# Repozitorijų ir sukurtų sprendimų aprašymai
+
+Skirta `README.md`, `DEPLOY.md`, `docs/`, architektūros aprašymams, ADR (Architecture Decision Records), *runbook* instrukcijoms ir įgyvendintų sprendimų santraukoms.
+
+## 1. Repozitorijos aprašymo (`README.md`) struktūra
+
+Laikykis glaustumo: skaitytojas per 30 sekundžių turi suprasti, ką projektas daro, kaip jį paleisti ir kur rasti svarbiausius failus.
+
+1. **Paskirtis (1–2 sakiniai):** ką sistema daro, kam skirta ir kokioje aplinkoje veikia.
+2. **Katalogų ir komponentų struktūra:** trumpas `tree` blokas arba lentelė su vienos eilutės paaiškinimais (veikiamąja rūšimi).
+3. **Reikalavimai ir priklausomybės:** tikslūs įrankiai, versijos, prieigos ar aplinkos kintamieji (be slaptažodžių ar raktų).
+4. **Paleidimas ir diegimas:** nukopijuojamos komandos eilės tvarka (atskiriant Windows PowerShell ir Linux/macOS, jei skiriasi).
+5. **Konfigūracija ir diagnostika:** pagrindiniai parametrai, testų paleidimas, dažniausios klaidos.
+6. **Ribojimai ir nuorodos:** žinomi apribojimai ir nuorodos į detalesnius dokumentus.
+
+## 2. Sukurto sprendimo ir ADR aprašymas
+
+Aprašydamas įgyvendintą sprendimą, migraciją ar architektūrinį pasirinkimą:
+
+- **Kontekstas ir problema:** koks konkretus poreikis ar ribojimas lėmė sprendimą.
+- **Sprendimas ir veikimo srautas:** kaip sistema veikia dabar (esamuoju laiku, jei tai jau veikianti architektūra), kokie komponentai tarpusavyje bendrauja.
+- **Alternatyvos ir kompromisai (*trade-offs*):** ką svarstėme, kodėl pasirinktas būtent šis variantas ir ko atsisakėme.
+- **Rizikos ir priklausomybės:** kas gali sugesti, nuo ko sprendimas priklauso (pvz., išoriniai API, OS ribojimai, tinklo politika).
+- **Palaikymas ir pakeitimų instrukcija (*runbook*):** kaip atnaujinti, patikrinti sveikatą ir atsukti atgal (*rollback*), jei reikia.
+
+### Būsenos ir faktų tikslumas
+
+- **Faktas (jau įgyvendinta):** *Skriptas `build_gemini_skill.py` sugeneruoja Gemini aplikacijos įgūdžio paketą į `gemini-app/`.*
+- **Sprendimas / riba:** *Palikome atskirą `custom/` katalogą, kad atnaujinimai neperrašytų lokalių taisyklių.*
+- **Rekomendacija / tolesnis žingsnis:** *Prieš keliant į pagrindinę šaką verta paleisti automatinius testus.*
+- Niekada nerašyk „įgyvendinta“ arba „patikrinta“, jei pakeitimas tik suplanuotas ar nebuvo paleistas.
+
+## 3. Techninių terminų ir identifikatorių jungimas
+
+Techninėje dokumentacijoje **dirbtinai neversk** programavimo kalbų, įrankių, CLI komandų, failų pavadinimų ir kodo identifikatorių (`Python`, `SQL`, `pull request`, `schema.yml`, `CI/CD`). Kad lietuviškas sakinys skambėtų natūraliai:
+
+| Vengti | Geriau | Kodėl |
+|---|---|---|
+| `plugin.json`'e nurodoma versija | Faile `plugin.json` nurodoma versija | Atraminis žodis priima linksnį, identifikatorius lieka tikslus. |
+| Paleidus `build.py`ą | Paleidus skriptą `build.py` | Be dirbtinių galūnių prie failų plėtinių. |
+| API's yra sukonfigūruotas | Sukonfigūruota API sąsaja | Veikiamoji arba tiksli konstrukcija su atraminiu daiktavardžiu. |
+| Šis PR'as buvo sumergintas | Šis *pull request* jau prijungtas / sulietas | Be žargono priesagų prie angliškų trumpinių. |
+| Atlikti testų paleidimą | Paleisti testus | Tiesus veiksmažodis vietoj daiktavardinio kanceliarito. |
+| Konfigūracija yra saugoma JSON formate | Konfigūracija saugoma JSON formatu | Įnagininkas *formatu*, o ne *formate*. |

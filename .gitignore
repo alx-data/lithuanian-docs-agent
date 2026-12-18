@@ -1,0 +1,15 @@
+# Vartotojo lokalūs pritaikymai (neperrašomi atnaujinant repo)
+custom/*.local.md
+
+# Lokaliai parsisiųsti VLKK šaltiniai
+skills/lithuanian-docs/resources/vlkk-*.md
+gemini-app/references/vlkk-*.md
+
+# Sugeneruoti platinimo archyvai
+dist/
+
+# Python ir OS šiukšlės
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

@@ -1,0 +1,17 @@
+{
+  "name": "lithuanian-docs-agent",
+  "displayName": "Lithuanian Docs Agent",
+  "version": "1.0.0",
+  "description": "Lietuviškos dokumentacijos, repozitorijų ir sukurtų sprendimų aprašymų rengimas, redagavimas ir kalbos auditas.",
+  "author": {
+    "name": "alx-data"
+  },
+  "repository": "https://github.com/alx-data/lithuanian-docs-agent",
+  "homepage": "https://github.com/alx-data/lithuanian-docs-agent",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Parašyk šios repozitorijos README.md lietuvių kalba pagal dabartinę failų struktūrą",
+    "Parenk sukurto sprendimo ir architektūrinių pasirinkimų (ADR) aprašymą lietuviškai",
+    "Patikrink šio dokumento lietuvių kalbą, skyrybą ir techninių terminų vartojimą"
+  ]
+}

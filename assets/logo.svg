@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Lithuanian Docs Agent">
+  <!-- ~10% margin (26px) around main graphic for clean UI framing -->
+  <rect x="28" y="28" width="200" height="200" rx="36" fill="#0F4C3A" stroke="#D9A441" stroke-width="6"/>
+  <!-- Stylized document outline -->
+  <path d="M84 68 H148 L176 96 V184 A10 10 0 0 1 166 194 H84 A10 10 0 0 1 74 184 V78 A10 10 0 0 1 84 68 Z" fill="#F7F4EA" stroke="#0B3327" stroke-width="4"/>
+  <path d="M148 68 V96 H176" fill="none" stroke="#0B3327" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Lithuanian woven diamond accent -->
+  <polygon points="125,94 147,116 125,138 103,116" fill="#D9A441" stroke="#0F4C3A" stroke-width="4"/>
+  <polygon points="125,105 136,116 125,127 114,116" fill="#9E2A2B"/>
+  <!-- Clean text lines -->
+  <line x1="94" y1="154" x2="156" y2="154" stroke="#0F4C3A" stroke-width="7" stroke-linecap="round"/>
+  <line x1="94" y1="172" x2="140" y2="172" stroke="#0F4C3A" stroke-width="7" stroke-linecap="round"/>
+</svg>
