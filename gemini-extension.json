@@ -1,6 +1,6 @@
 {
   "name": "lithuanian-docs-agent",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Lietuviškos dokumentacijos, repozitorijų ir sukurtų sprendimų aprašymų rengimas, redagavimas ir kalbos auditas.",
   "skills": [
     "./skills"

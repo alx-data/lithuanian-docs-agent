@@ -1,10 +1,13 @@
 # Oficialūs šaltiniai ir citavimo principai
 
-## Patikros seka
+## Patikros seka ir kada tikrinti internete
 
 1. Pirmiausia remkis pridėtomis žiniomis, vartotojo žodynu ir projekto stiliumi.
-2. Naujus terminus, tikslų kirčiavimą, retesnę skyrybą ar žodžio valdymą tikrink tik oficialiuose šaltiniuose.
-3. Jei oficialaus šaltinio patikrinti nepavyko – **aiškiai įvardyk, kas liko nepatikrinta**. Necituok trečiųjų šalių kopijų kaip oficialaus šaltinio ir neišgalvok taisyklių numerių.
+2. **Standartinių kalbos taisyklių** (linksnių valdymo, įprastos skyrybos, skaičių formatavimo, kalkių) **internete netikrink** – jos išspręstos pridėtuose dokumentuose.
+3. Į išorinius šaltinius kreipkis **tik tada**, kai:
+   - kyla abejonių dėl konkretaus oficialaus termino ar jo statuso (*aprobuotas* / *teiktinas* / *neteiktinas*); arba
+   - vartotojas aiškiai prašo formalaus kalbos audito su tiksliomis nuorodomis į VLKK taisyklių punktus.
+4. Jei oficialaus šaltinio patikrinti nepavyko – **aiškiai įvardyk, kas liko nepatikrinta**. Necituok trečiųjų šalių kopijų kaip oficialaus šaltinio ir neišgalvok taisyklių numerių.
 
 ## Oficialūs šaltiniai
 

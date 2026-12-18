@@ -10,6 +10,13 @@ Skirta oficialiems laiškams, raštams, protokolams, katalogo / metaduomenų apr
 - Išsaugok tikslų modalumą: *galite pateikti* (galimybė), *prašome pateikti* (prašymas), *privalote pateikti* (pareiga).
 - Protokoluose aiškiai skirk pasiūlymą (*pasiūlė atidėti*) nuo sprendimo (*nutarė atidėti*).
 - Katalogo ir UI/metaduomenų aprašymuose išskleisk angliškus daiktavardžių samplaikus į aiškią lietuvišką frazę (pvz., *Application review deadline* → *paraiškos vertinimo terminas* arba *paskutinė paraiškos pateikimo diena* pagal procesą).
+
+### Katalogo ir metaduomenų aprašymo šablonas
+Aprašant lentelę, duomenų rinkinį ar modelį kataloge:
+1. **Paskirtis (1 sakinys):** ką objektas aprašo (be perteklinių įžangų *„Ši lentelė skirta...“*).
+2. **Granuliškumas:** ką reiškia vienas įrašas / eilutė (pvz., *vienas įrašas atitinka vieną kliento sąskaitą per dieną*).
+3. **Šaltinis ir atnaujinimo dažnis:** iš kur gaunami duomenys ir kaip dažnai atnaujinami.
+4. **Apribojimai ir išimtys:** trūkstami laukai, istorinė riba, filtravimo sąlygos.
 - Jei tekste yra skaitinių kintamųjų (`{count}`), tikrink tiek CLDR daugiskaitos kategoriją (`one` / `few` / `many` / `other`), tiek sakinio linksnį: *1 naujas pranešimas*, *2 nauji pranešimai*, *11 naujų pranešimų*, bet *Gavote 1 naują pranešimą*, *Gavote 2 naujus pranešimus*, *Gavote 11 naujų pranešimų* (o trupmenoms: *1,5 litro* – CLDR `many` kategorija). Visada išlaikyk `{placeholder}` ir žymėjimo sintaksę nepakeistą.
 
 ## 2. Įrodymais grįstas kalbos auditas ir redagavimas
