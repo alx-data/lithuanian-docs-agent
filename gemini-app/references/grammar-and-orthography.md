@@ -31,6 +31,11 @@ Konsoliduota iš `Darth-Carrotpie/language-skill-LT` (gramatikos ir rašybos san
 - **Išplėstinės dalyvinės aplinkybės:** pagal VLKK taisykles skyryba dažnai pasirenkama pagal intonacinę pauzę (*Baigusi darbą Rasa išėjo* arba *Baigusi darbą, Rasa išėjo*). Tikslią normą visada pasitikrink oficialiose skyrybos taisyklėse.
 - **Dažnos rašybos klaidos:** *vis dėlto* (du žodžiai), *iš tikrųjų*, *iš naujo*, *grįžti*, *siųsti*, *tęsti*, *įgyvendinti*.
 - **Didžiosios raidės ir kabutės:** oficialių įstaigų pavadinimuose – tik pirmas žodis ir tikriniai vardai (*Vilniaus universitetas*), simboliniuose pavadinimuose – didžioji raidė ir lietuviškos kabutės (*projektas „Atvira mokykla“*).
+- **Skaičiai, procentai, vienetai ir intervalai:**
+  - dešimtainę dalį skirk kableliu (`1,5`, `0,5 %`, `10,18 €`, ne `1.5`);
+  - tarpą dėk prieš `%`, `‰`, `°C`, `€` ir matavimo vienetus (`50 %`, `10 ms`, `−5 °C`), bet kampo laipsnius rašyk be tarpo (`90°`);
+  - keturženklius ir didesnius skaičius (išskyrus metus ir identifikatorius) skirk tarpu (`10 000`, `2 458 €`, ne `10,000`);
+  - skaičių ir vieno žodžio intervalus rašyk su brūkšniu be tarpų (`1–2`, `15–20 %`, `§ 33–38`, *sausio–kovo*, *Vilnius–Kaunas*), o kelių žodžių intervalus – su tarpais (*2025 m. sausio 1 d. – 2026 m. gruodžio 31 d.*).
 
 ## 5. Dažniausios LLM kalkės ir kanceliaritai (vengti → geriau)
 
@@ -46,3 +51,5 @@ Konsoliduota iš `Darth-Carrotpie/language-skill-LT` (gramatikos ir rašybos san
 | *sekančiame žingsnyje* | *kitame žingsnyje* / *toliau* |
 | *tame tarpe* | *be kita ko*, *įskaitant*, *tarp jų* |
 | *peržiūrėti žemiau esančią lentelę* | *žr. toliau pateiktą lentelę* |
+| *tikslu* (*tikslu patikrinti*) | *siekiant patikrinti*, *kad patikrintume* |
+| *kaip taisyklė* | *paprastai*, *dažniausiai* |

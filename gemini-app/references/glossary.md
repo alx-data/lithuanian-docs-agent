@@ -13,6 +13,6 @@
 |---|---|---|---|
 | Data controller | *duomenų valdytojas* | Oficialus ES/BDAR terminas (EDPB / IATE) | Sprendžia dėl asmens duomenų tvarkymo tikslų ir priemonių |
 | Data processor | *duomenų tvarkytojas* | Oficialus ES/BDAR terminas (EDPB / IATE) | Tvarko duomenis valdytojo vardu; nepainioti su valdytoju |
-| Pull request / Commit / Branch | palikti `pull request`, `commit`, `branch` (arba *šaka*) | Techninė dokumentacija | Neversti dirbtinai; jungti su atraminiu žodžiu (*šis `pull request`*) |
+| Pull request / Commit / Branch | palikti *pull request*, *commit*, *branch* (arba *šaka*) | Techninė dokumentacija | Neversti dirbtinai; procesų terminus rašyti kursyvu, o tikslius CLI/failų identifikatorius – `inline code` |
 | Runbook / Rollback | *pakeitimų / palaikymo instrukcija* (*runbook*), *atsukimas atgal* (*rollback*) | Techninė dokumentacija | Pirmą kartą galima nurodyti abu, vėliau – nuosekliai |
 | Release / Deployment | *leidimas* (*release*), *diegimas* (*deployment*) | Techninė dokumentacija | Pagal kontekstą: kodo diegimas į aplinką arba versijos išleidimas |

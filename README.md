@@ -66,8 +66,8 @@ python skills/lithuanian-docs/scripts/lookup_rule.py --source skyryba --section 
    - **Konkrečiame projekte (Antigravity):** susikurkite `.agents/lt-style.md` ir `.agents/lt-glossary.md` pagal šablonus iš [`examples/`](examples/). Jie automatiškai turi aukščiausią prioritetą.
    - **Globaliai plugine:** nukopijuokite šablonus į `custom/style.local.md` ir `custom/glossary.local.md` (šie failai įtraukti į `.gitignore`, todėl `git pull` jų neištrins).
    - **Gemini aplikacijoje:** susikurkite atskirą organizacijos žodyno įgūdį pagal [`examples/glossary.template.md`](examples/glossary.template.md) ir derinkite juos kartu pokalbyje (*skill stacking*).
-2. **IT / inžinerinis vs. viešojo sektoriaus tonas:**
-   - Pasirinkite paruoštą pavyzdį [`examples/style-tech-docs.md`](examples/style-tech-docs.md) arba [`examples/style-public-sector.md`](examples/style-public-sector.md).
+2. **IT / inžinerinis, duomenų architektūros vs. viešojo sektoriaus tonas:**
+   - Pasirinkite paruoštą pavyzdį [`examples/style-tech-docs.md`](examples/style-tech-docs.md), [`examples/style-public-sector.md`](examples/style-public-sector.md) arba duomenų architektūros žodyną [`examples/glossary-data-engineering.md`](examples/glossary-data-engineering.md).
 3. **Aktyvavimo ribų keitimas:**
    - Redaguokite [`skills/lithuanian-docs/SKILL.md`](skills/lithuanian-docs/SKILL.md) arba [`templates/gemini-app-skill.tmpl.md`](templates/gemini-app-skill.tmpl.md) `description` lauką (išlaikant ≤ 1 024 simbolių ribą).
 

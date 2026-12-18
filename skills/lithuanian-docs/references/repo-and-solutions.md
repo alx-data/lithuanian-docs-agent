@@ -32,7 +32,7 @@ Aprašydamas įgyvendintą sprendimą, migraciją ar architektūrinį pasirinkim
 
 ## 3. Techninių terminų ir identifikatorių jungimas
 
-Techninėje dokumentacijoje **dirbtinai neversk** programavimo kalbų, įrankių, CLI komandų, failų pavadinimų ir kodo identifikatorių (`Python`, `SQL`, `pull request`, `schema.yml`, `CI/CD`). Kad lietuviškas sakinys skambėtų natūraliai:
+Techninėje dokumentacijoje **dirbtinai neversk** programavimo kalbų, įrankių, CLI komandų, failų pavadinimų ir kodo identifikatorių (`Python`, `SQL`, `schema.yml`, `CI/CD`). Formatavimo standartas: `inline code` naudok tik tiksliems failams, komandoms ir kodo identifikatoriams, o *kursyvą* – pasiskolintiems procesų ir metodologijų terminams (*pull request*, *commit*, *branch*, *runbook*, *rollback*, *skill stacking*). Kad lietuviškas sakinys skambėtų natūraliai:
 
 | Vengti | Geriau | Kodėl |
 |---|---|---|
