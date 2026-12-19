@@ -8,4 +8,4 @@ Nukopijuokite šį failą į savo projekto `.agents/lt-style.md` (Antigravity) a
 - **Natūrali jungtis su atraminiu žodžiu:** rašykite *faile `config.yaml`*, *skriptas `deploy.py`*, *komanda `git rebase`*, o ne *`config.yaml`'e*.
 - **Tiesus ir aktyvus tonas:** veikiamoji rūšis (*servisas apdoroja įvykius*, o ne *įvykiai yra apdorojami serviso*).
 - **Faktų ir rekomendacijų skyrimas:** visada atskirkite, kas jau veikia kode, nuo to, kas tik siūloma ateičiai.
-- **Kodo ir schemų tikslumas:** niekada nekeiskite tikrų kodo simbolių, kintamųjų pavadinimų, API raktų ar `{placeholder}` žymių.
+- **Kodo ir schemų tikslumas:** niekada nekeiskite tikrų kodo simbolių, kintamųjų pavadinimų, API raktų ar kintamųjų žymių (pvz., `{count}`).

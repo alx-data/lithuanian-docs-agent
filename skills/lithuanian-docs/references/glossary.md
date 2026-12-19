@@ -18,7 +18,7 @@
 | Data management | *duomenų valdymas* | Techninė praktika | Skirti nuo *duomenų valdysenos* (*governance*) |
 | Data lineage | *duomenų kilmė* / *kilmės grandinė* | Techninė ir katalogo dokumentacija | Pirmą kartą galima patikslinti (*lineage*) |
 | Data product | *duomenų produktas* | Katalogo ir verslo dokumentacija | Vartoti linksniuojamą lietuvišką terminą |
-| Data steward | *duomenų prižiūrėtojas* / *stiuartas* | Organizacijos praktika | Laikytis projekto žodyno; nepainioti su BDAR *duomenų tvarkytoju* |
+| Data steward | *duomenų prižiūrėtojas* / *stiuardas* | Organizacijos praktika | Laikytis projekto žodyno; nepainioti su BDAR *duomenų tvarkytoju* |
 | Staging / Production environment | *parengiamoji* (arba *tarpinė*) *aplinka* / *gamybinė aplinka* | Techninė praktika (VLKK Terminų banke *aprobuoto* nėra) | *Staging* skirti nuo bendrosios *testavimo* aplinkos; ETL *staging area* → *tarpinė / parengimo sritis* |
 | Authentication / Authorization | *tapatybės nustatymas* / *įgaliojimų tikrinimas* | IT saugumo terminologija | Vietoj *autentifikavimas* / *autorizavimas* rišliame tekste |
 | Cache | *podėlis* | IT terminologija | Tinkamas tiek techninei, tiek bendrajai dokumentacijai |
@@ -27,5 +27,7 @@
 | Stakeholder | *suinteresuotoji šalis* | Oficiali / verslo praktika | Vartoti vietoj anglicizmo *steikholderis* |
 | Breaking change | *suderinamumą laužantis pakeitimas* | Techninė dokumentacija | Pirmą kartą galima patikslinti (*breaking change*) |
 | Pull request / Commit / Branch | palikti *pull request*, *commit*, *branch* (arba *šaka*) | Techninė dokumentacija | Procesų terminus rašyti kursyvu, o tikslius CLI/failų identifikatorius – įterptinio kodo stiliumi |
-| Runbook / Rollback | *pakeitimų / palaikymo instrukcija* (*runbook*), *atsukimas atgal* (*rollback*) | Techninė dokumentacija | Pirmą kartą galima nurodyti abu, vėliau – nuosekliai |
+| Runbook / Rollback | *pakeitimų / palaikymo instrukcija* (*runbook*), *grąžinimas į ankstesnę versiją / būseną* (arba *pakeitimų atšaukimas*, *rollback*) | Techninė dokumentacija | Pirmą kartą galima nurodyti abu, vėliau – nuosekliai |
+| Logs | *veiklos žurnalas* / *žurnalo įrašai* | Techninė dokumentacija | Vengti anglicizmo *logai*; pirmą kartą galima patikslinti (*logs*) |
+| Health check | *veikimo patikra* / *būsenos patikra* | Techninė dokumentacija | Vengti pažodinės kalkės *sveikatos patikra* |
 | Release / Deployment | *leidimas* (*release*), *diegimas* (*deployment*) | Techninė dokumentacija | Pagal kontekstą: versijos išleidimas arba diegimas į aplinką |

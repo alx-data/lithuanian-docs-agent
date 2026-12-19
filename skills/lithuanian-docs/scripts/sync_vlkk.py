@@ -31,7 +31,7 @@ SKYRYBA_DOCX_URL = (
     "f282c780052411ea9d279ea27696ab7b/eDlgjBYiif/format/MSO2010_DOCX/"
 )
 SKYRYBA_SOURCE_URL = "https://www.e-tar.lt/portal/lt/legalAct/f282c780052411ea9d279ea27696ab7b/asr"
-RASYBA_PDF_URL = "https://emokykla.lt/upload/files/2023/12/05/rasyba-2022_2.pdf"
+RASYBA_PDF_URL = "https://www.vlkk.lt/media/public/file/Nutarimai/Ra%C5%A1yba_2022.pdf"
 
 
 def sync_skyryba(gemini_copy: bool) -> Path:
