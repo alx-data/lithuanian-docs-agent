@@ -24,12 +24,13 @@ Aprašant lentelę, duomenų rinkinį ar modelį kataloge:
 
 ## 3. UI pranešimai ir skaitiniai kintamieji (`{count}`)
 
-Jei tekste yra skaitinių kintamųjų (`{count}`), tikrink tiek CLDR daugiskaitos kategoriją (`one` / `few` / `many` / `other`), tiek sakinio linksnį:
+Jei tekste yra skaitinių kintamųjų (`{count}`), tikrink tiek CLDR daugiskaitos kategoriją, tiek sakinio linksnį:
+- CLDR taisyklės: `one` – baigiasi `1`, išskyrus `11` (`1`, `21`, `31`); `few` – baigiasi `2–9`, išskyrus `12–19` (`2–9`, `22–29`); `many` – trupmenos (pvz., `0,5`, `1,5`); `other` – `0`, `10–20`, `30`, `100`;
 - vardininkas: *1 naujas pranešimas*, *2 nauji pranešimai*, *11 naujų pranešimų*;
 - galininkas po veiksmažodžio: *Gavote 1 naują pranešimą*, *Gavote 2 naujus pranešimus*, *Gavote 11 naujų pranešimų*;
 - trupmenos (CLDR `many` kategorija): *1,5 litro*.
 
-Visada išlaikyk `{placeholder}` ir žymėjimo sintaksę nepakeistą.
+Visada išlaikyk kintamųjų žymes (pvz., `{count}`) ir žymėjimo sintaksę nepakeistas.
 
 ## 4. Įrodymais grįstas kalbos auditas ir redagavimas
 

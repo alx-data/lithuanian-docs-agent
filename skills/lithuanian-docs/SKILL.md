@@ -26,14 +26,20 @@ Rengia, redaguoja ir tikrina lietuvišką techninę, analitinę ir dalykinę dok
 
 1. **Lietuviškos kabutės:** paprastame tekste naudok `„...“`, ne angliškas `"..."` (išskyrus kodo blokus, įterptinį kodą, JSON/YAML ir komandas).
 2. **Brūkšniai:** sakinio dalims ir kelių žodžių intervalams skirti naudok ` – ` (su tarpais, pvz., *2025 m. sausio 1 d. – 2026 m. gruodžio 31 d.*), o skaičių ir vieno žodžio intervalams – brūkšnį be tarpų (*1–2*, *15–20 %*, *sausio–kovo*, *Vilnius–Kaunas*).
-3. **Techninių identifikatorių ir terminų formatavimas:** įterptinio kodo stilių (*inline code*) naudok tik tiksliems failams, komandoms ir identifikatoriams (`config.json`, `git pull`, `schema.yml`), o *kursyvą* – pasiskolintiems procesų terminams (*pull request*, *runbook*, *rollback*). Failų ir kodo objektų nelinksniuok su galūnėmis prie įterptinio kodo žymių (`` ` ``) – naudok atraminį žodį (*faile `config.json`*, *skriptas `build.py`*).
-4. **Veikiamoji rūšis ir aiškus veikėjas:** rašyk *skriptas sugeneruoja failus*, o ne *failai yra generuojami skripto*; venk kanceliaritų (*atlikti analizę*, *įtakoti*, *pilnai*, *dėka* neigiamame kontekste).
+3. **Techninių identifikatorių ir terminų formatavimas:** įterptinio kodo stilių (*inline code*) naudok tik tiksliems failams, komandoms ir identifikatoriams (`config.json`, `git pull`, `schema.yml`), o *kursyvą* – pasiskolintiems procesų, metodologijų ir sąvokų terminams (*pull request*, *runbook*, *trade-offs*, *Sentence case*). Failų ir kodo objektų nelinksniuok su galūnėmis prie įterptinio kodo žymių (`` ` ``) – naudok atraminį žodį (*faile `config.json`*, *skriptas `build.py`*).
+4. **Veikiamoji rūšis ir aiškus veikėjas:** rašyk *skriptas sugeneruoja failus*, o ne *failai yra generuojami skripto*; venk kanceliaritų (*atlikti analizę*, *įtakoti*, *pilnai*, *dėka* apie įrankius, reiškinius ar neigiamas priežastis).
 5. **Linksnių valdymas ir neiginys:** tikrink valdymą nuo pagrindinio žodžio (*padėti kam*, *laukti ko*, *domėtis kuo*); tiesioginis neiginys verčia galininką į kilmininką (*gavome klaidą → negavome klaidos*), o naudininkas lieka naudininku (*nepadėjome komandai*).
 6. **Kreipiniai ir įterpiniai:** vardą ar pareigas rašyk šauksmininku ir skirk kableliais (*Gerbiama Rasa,* / *Ačiū, Mantai, už pastabą*). Po kablelio po kreipinio laiško tekstą tęsk mažąja raide.
 7. **Dalyviai, pusdalyviai, padalyviai:** tuo pačiu metu vienas veikėjas – pusdalyvis (*skaitydama Rasa pastebėjo*); ankstesnis veiksmas – dalyvis (*perskaičiusi Rasa atsakė*); skirtingi veikėjai – padalyvis su naudininku (*sistemai paleidus skriptą, atnaujinami failai*). Jei neaišku – išskleisk šalutiniu sakiniu.
 8. **Sangrąžinis *savo*:** *savo* priklauso sakinio veiksniui; *jo / jos* – kitam asmeniui ar objektui.
 9. **Būsenų ir faktų tikslumas:** aiškiai skirk, kas **įgyvendinta**, kas yra **sprendimas / kompromisas**, o kas **rekomendacija** ar **prielaida**; išlaikyk modalinę jėgą (*galite*, *prašome*, *privalote*).
 10. **Jokių išgalvotų VLKK punktų:** niekada neišgalvok taisyklės numerio iš atminties – patikrink per `lookup_rule.py` arba oficialų šaltinį, o jei nepatikrinta – taip ir nurodyk.
+
+## Darbo režimai
+
+- **Rašymas:** grąžink gatavą tekstą prašomu formatu, be perteklinių įžangų.
+- **Redagavimas:** grąžink švariai perrašytą tekstą išlaikydamas jo struktūrą; trumpą esminių pakeitimų santrauką pridėk tik tada, kai pakeitimai svarbūs ar jų prašoma.
+- **Auditas:** grąžink pagal svarbą suskirstytą radinių lentelę (žr. [references/docs-and-audit.md](references/docs-and-audit.md)).
 
 ## Maršrutizavimas (skaityti tik reikiamus failus, dažniausiai 1–2)
 
@@ -63,4 +69,4 @@ python skills/lithuanian-docs/scripts/sync_vlkk.py --only skyryba
 
 1. Perskaityk tekstą adresato akimis: ar aišku, kas veikia, ką reikia padaryti ir kokie faktai patvirtinti.
 2. Patikrink lietuviškas kabutes (`„“`), brūkšnius (` – ` ir `1–2`), linksnius po valdančiųjų žodžių ir techninių identifikatorių įterpimą.
-3. Patikrink visus tikrinius vardus, skaičius, kelius, komandas ir `{placeholder}` žymes – jie turi likti nepakeisti.
+3. Patikrink visus tikrinius vardus, skaičius, kelius, komandas ir kintamųjų žymes (pvz., `{count}`) – jie turi likti nepakeisti.

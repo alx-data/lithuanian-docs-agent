@@ -1,7 +1,7 @@
 {
   "name": "lithuanian-docs-agent",
   "displayName": "Lithuanian Docs Agent",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Lietuviškos dokumentacijos, repozitorijų ir sukurtų sprendimų aprašymų rengimas, redagavimas ir kalbos auditas.",
   "author": {
     "name": "alx-data"

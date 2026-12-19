@@ -18,9 +18,9 @@ Laikykis glaustumo: skaitytojas per 30 sekundžių turi suprasti, ką projektas 
 Aprašant diegimą ir operacinį palaikymą, pateik tik tai, ko reikia norint saugiai paleisti ir patikrinti sistemą:
 
 1. **Aplinkos kintamieji ir paslaptys:** kintamojo pavadinimas, paskirtis ir ar jis privalomas (be tikrų reikšmių).
-2. **Diegimo eiga:** tikslios komandos eilės tvarka pagal aplinką (pvz., *parengiamoji* vs. *gamybinė*).
-3. **Veikimo patikra (*smoke test*):** kaip įsitikinti, kad diegimas sėkmingas (konkretus galinis taškas, komanda ar logų įrašas).
-4. **Atsukimas atgal (*rollback*):** ką daryti, jei diegimas nepavyko arba sukėlė klaidų.
+2. **Diegimo eiga:** tikslios komandos eilės tvarka pagal aplinką (pvz., *parengiamoji* ir *gamybinė*).
+3. **Veikimo patikra (*smoke test*):** kaip įsitikinti, kad diegimas sėkmingas (konkretus galinis taškas, komanda ar veiklos žurnalo (*logs*) įrašas).
+4. **Grąžinimas į ankstesnę versiją (*rollback*):** ką daryti, jei diegimas nepavyko arba sukėlė klaidų.
 
 ## 3. Sukurto sprendimo ir ADR aprašymas
 
@@ -30,7 +30,7 @@ Aprašydamas įgyvendintą sprendimą, migraciją ar architektūrinį pasirinkim
 - **Sprendimas ir veikimo srautas:** kaip sistema veikia dabar (esamuoju laiku, jei tai jau veikianti architektūra), kokie komponentai tarpusavyje bendrauja.
 - **Alternatyvos ir kompromisai (*trade-offs*):** ką svarstėme, kodėl pasirinktas būtent šis variantas ir ko atsisakėme.
 - **Rizikos ir priklausomybės:** kas gali sugesti, nuo ko sprendimas priklauso (pvz., išoriniai API, OS ribojimai, tinklo politika).
-- **Palaikymas ir pakeitimų instrukcija (*runbook*):** kaip atnaujinti, patikrinti sveikatą ir atsukti atgal (*rollback*), jei reikia.
+- **Palaikymas ir pakeitimų instrukcija (*runbook*):** kaip atnaujinti, patikrinti veikimą ir prireikus grąžinti ankstesnę būseną (*rollback*).
 
 ### Būsenos ir faktų tikslumas
 
@@ -44,7 +44,7 @@ Aprašydamas įgyvendintą sprendimą, migraciją ar architektūrinį pasirinkim
 - **Antraštės (*Sentence case*):** lietuviškose Markdown antraštėse didžiąja raide rašyk tik pirmą žodį ir tikrinius vardus (*Diegimo eiga ir patikra*, ne *Diegimo Eiga ir Patikra*).
 - **Diagramos (pvz., Mermaid):** mazgų etiketes ir ryšių aprašus rašyk lietuviškai, išskyrus tikslius sistemų, servisų ar lentelių identifikatorius.
 - **SQL ir kodo komentarai:** derink pagal projekto standartą; lietuviškuose komentaruose išlaikyk diakritikus.
-- **Klaidų pranešimai ir logai:** sistemos klaidos tekstą cituok tiksliai originalo kalba, o paaiškinimą pateik lietuviškai.
+- **Klaidų pranešimai ir veiklos žurnalas (*logs*):** sistemos klaidos tekstą cituok tiksliai originalo kalba, o paaiškinimą pateik lietuviškai.
 
 ## 5. Techninių terminų ir identifikatorių jungimas
 
