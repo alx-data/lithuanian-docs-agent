@@ -13,7 +13,16 @@ Laikykis glaustumo: skaitytojas per 30 sekundžių turi suprasti, ką projektas 
 5. **Konfigūracija ir diagnostika:** pagrindiniai parametrai, testų paleidimas, dažniausios klaidos.
 6. **Ribojimai ir nuorodos:** žinomi apribojimai ir nuorodos į detalesnius dokumentus.
 
-## 2. Sukurto sprendimo ir ADR aprašymas
+## 2. Diegimo vadovas (`DEPLOY.md`) ir *runbook*
+
+Aprašant diegimą ir operacinį palaikymą, pateik tik tai, ko reikia norint saugiai paleisti ir patikrinti sistemą:
+
+1. **Aplinkos kintamieji ir paslaptys:** kintamojo pavadinimas, paskirtis ir ar jis privalomas (be tikrų reikšmių).
+2. **Diegimo eiga:** tikslios komandos eilės tvarka pagal aplinką (pvz., *parengiamoji* vs. *gamybinė*).
+3. **Veikimo patikra (*smoke test*):** kaip įsitikinti, kad diegimas sėkmingas (konkretus galinis taškas, komanda ar logų įrašas).
+4. **Atsukimas atgal (*rollback*):** ką daryti, jei diegimas nepavyko arba sukėlė klaidų.
+
+## 3. Sukurto sprendimo ir ADR aprašymas
 
 Aprašydamas įgyvendintą sprendimą, migraciją ar architektūrinį pasirinkimą:
 
@@ -25,20 +34,27 @@ Aprašydamas įgyvendintą sprendimą, migraciją ar architektūrinį pasirinkim
 
 ### Būsenos ir faktų tikslumas
 
-- **Faktas (jau įgyvendinta):** *Skriptas `build_gemini_skill.py` sugeneruoja Gemini aplikacijos įgūdžio paketą į `gemini-app/`.*
-- **Sprendimas / riba:** *Palikome atskirą `custom/` katalogą, kad atnaujinimai neperrašytų lokalių taisyklių.*
+- **Faktas (jau įgyvendinta):** *Skriptas `deploy.py` sugeneruoja platinimo paketą į `dist/`.*
+- **Sprendimas / riba:** *Palikome atskirą `local/` katalogą, kad atnaujinimai neperrašytų vietinių nustatymų.*
 - **Rekomendacija / tolesnis žingsnis:** *Prieš keliant į pagrindinę šaką verta paleisti automatinius testus.*
 - Niekada nerašyk „įgyvendinta“ arba „patikrinta“, jei pakeitimas tik suplanuotas ar nebuvo paleistas.
 
-## 3. Techninių terminų ir identifikatorių jungimas
+## 4. Praktinės techninės dokumentacijos konvencijos
 
-Techninėje dokumentacijoje **dirbtinai neversk** programavimo kalbų, įrankių, CLI komandų, failų pavadinimų ir kodo identifikatorių (`Python`, `SQL`, `schema.yml`, `CI/CD`). Formatavimo standartas: `inline code` naudok tik tiksliems failams, komandoms ir kodo identifikatoriams, o *kursyvą* – pasiskolintiems procesų ir metodologijų terminams (*pull request*, *commit*, *branch*, *runbook*, *rollback*, *skill stacking*). Kad lietuviškas sakinys skambėtų natūraliai:
+- **Antraštės (*Sentence case*):** lietuviškose Markdown antraštėse didžiąja raide rašyk tik pirmą žodį ir tikrinius vardus (*Diegimo eiga ir patikra*, ne *Diegimo Eiga ir Patikra*).
+- **Diagramos (pvz., Mermaid):** mazgų etiketes ir ryšių aprašus rašyk lietuviškai, išskyrus tikslius sistemų, servisų ar lentelių identifikatorius.
+- **SQL ir kodo komentarai:** derink pagal projekto standartą; lietuviškuose komentaruose išlaikyk diakritikus.
+- **Klaidų pranešimai ir logai:** sistemos klaidos tekstą cituok tiksliai originalo kalba, o paaiškinimą pateik lietuviškai.
+
+## 5. Techninių terminų ir identifikatorių jungimas
+
+Techninėje dokumentacijoje **dirbtinai neversk** programavimo kalbų, įrankių, CLI komandų, failų pavadinimų ir kodo identifikatorių (`Python`, `SQL`, `schema.yml`, `CI/CD`). Formatavimo standartas: įterptinio kodo stilių (*inline code*) naudok tik tiksliems failams, komandoms ir kodo identifikatoriams, o *kursyvą* – pasiskolintiems procesų ir metodologijų terminams (*pull request*, *commit*, *branch*, *runbook*, *rollback*, *skill stacking*). Kad lietuviškas sakinys skambėtų natūraliai:
 
 | Vengti | Geriau | Kodėl |
 |---|---|---|
 | `plugin.json`'e nurodoma versija | Faile `plugin.json` nurodoma versija | Atraminis žodis priima linksnį, identifikatorius lieka tikslus. |
 | Paleidus `build.py`ą | Paleidus skriptą `build.py` | Be dirbtinių galūnių prie failų plėtinių. |
-| API's yra sukonfigūruotas | Sukonfigūruota API sąsaja | Veikiamoji arba tiksli konstrukcija su atraminiu daiktavardžiu. |
+| API's yra sukonfigūruotas | Sukonfigūruota API prieiga (arba Sukonfigūruotas API) | Be pleonazmo „API sąsaja“ ir be žargono galūnės. |
 | Šis PR'as buvo sumergintas | Šis *pull request* jau prijungtas / sulietas | Be žargono priesagų prie angliškų trumpinių. |
 | Atlikti testų paleidimą | Paleisti testus | Tiesus veiksmažodis vietoj daiktavardinio kanceliarito. |
 | Konfigūracija yra saugoma JSON formate | Konfigūracija saugoma JSON formatu | Įnagininkas *formatu*, o ne *formate*. |

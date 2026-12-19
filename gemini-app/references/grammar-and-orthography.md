@@ -1,6 +1,6 @@
 # Gramatika, skyryba, rašyba ir LLM klaidų prevencija
 
-Konsoliduota iš `Darth-Carrotpie/language-skill-LT` (gramatikos ir rašybos santraukų) bei papildyta dažniausiomis techninio ir LLM generuojamo lietuviško teksto klaidomis.
+Praktinės lietuvių kalbos taisyklės ir dažniausių dirbtinio intelekto generuojamo teksto klaidų prevencija.
 
 ## 1. Linksnių valdymas ir derinimas
 
@@ -9,12 +9,13 @@ Konsoliduota iš `Darth-Carrotpie/language-skill-LT` (gramatikos ir rašybos san
 - **Derinimas ir santykiniai įvardžiai:** *nauja sutartis → naują sutartį → naujoje sutartyje*. Santykinis įvardis giminę ir skaičių ima iš pagrindinio žodžio, o linksnį – iš savo sakinio dalies: *sutartis, kurią pasirašėme, įsigaliojo*.
 - **Neiginio kilmininkas:** tiesioginis neiginys keičia galininką į kilmininką (*gavome laišką → negavome laiško*). Leksikinis naudininkas ar įnagininkas nesikeičia (*nepadėjome komandai*, *nesidomėjome tuo*). Esant įterptai bendračiai, pirmiausia nustatyk, kuris veiksmažodis paneigtas ir kuris valdo daiktavardį.
 
-## 2. Žodžių tvarka ir sakinio fokusas
+## 2. Žodžių tvarka, fokusas ir registras
 
 - Nauja ar pabrėžiama informacija paprastai eina sakinio pabaigoje: *Planą pristatė Rasa* atsako į klausimą *Kas pristatė?*, o *Rasa pristatė planą* – *Ką pristatė?*.
 - Dalelytės *tik* vieta keičia prasmę: *Tik Rasa perskaitė* vs. *Rasa perskaitė tik įvadą*.
 - *Ne visi sutiko* (dalis pritarė) skiriasi nuo *Niekas nesutiko*.
 - Nekartok asmeninio įvardžio (*aš*, *mes*, *jis*, *ji*), kai veikėjas aiškus iš veiksmažodžio galūnės: *Peržiūrėjau dokumentą ir pataisiau nuorodą*.
+- **Kreipinio *Jūs* didžioji raidė ir registro nuoseklumas:** *Jūs* (ir *Jūsų*, *Jums*) didžiąja raide rašyk tik oficialiai kreipiantis į vieną konkretų asmenį laiške ar rašte; techninėje dokumentacijoje ir kreipiantis į grupę (daugiskaita) rašyk *jūs* mažąja raide. Visame dokumente išlaikyk vieną kreipimosi stilių (nepainiok *tu* ir *jūs*).
 
 ## 3. Laikai, veikėjai ir sangrąža
 
@@ -24,11 +25,13 @@ Konsoliduota iš `Darth-Carrotpie/language-skill-LT` (gramatikos ir rašybos san
 - **Padalyvis** (*-ant, -int, -us*): kitų veikėjų foninis veiksmas su naudininku (*Sistemai patikrinus duomenis, ataskaita išsiunčiama*) arba beasmenė instrukcija (*Pildant formą reikia nurodyti adresą*). Jei veikėjai gali susipainioti – rašyk šalutinį sakinį (*Kai sistema patikrino duomenis...*).
 - **Sangrąžinis *savo*:** *Rasa įkėlė savo ataskaitą* (pačios Rasos); *Rasa įkėlė jos ataskaitą* (kitos moters).
 
-## 4. Skyryba ir rašyba
+## 4. Skyryba, rašyba, skaičiai ir datos
 
 - **Šalutinis sakinys ir įterpinys:** *Kai baigsis diegimas, paleiskite testus.* *Failas, kurį pakeitėme, yra šaknyje.* *Ačiū, Rasa, už pastabą.*
 - **Vienarūšiai tariniai:** *Perskaičiau tekstą ir pataisiau klaidas* (be kablelio prieš *ir*, kai tas pats veiksnys). Kablelis prieš *ir* atsiranda tik tada, kai uždaro prieš jį buvusį šalutinį sakinį: *Perskaičiau tekstą, kurį atsiuntei, ir pataisiau klaidas.*
 - **Išplėstinės dalyvinės aplinkybės:** pagal VLKK taisykles skyryba dažnai pasirenkama pagal intonacinę pauzę (*Baigusi darbą Rasa išėjo* arba *Baigusi darbą, Rasa išėjo*). Tikslią normą visada pasitikrink oficialiose skyrybos taisyklėse.
+- **Ilgasis brūkšnys (`—`) vs. vidutinis brūkšnys (`–`):** nenaudok angliško ilgojo brūkšnio `—` be tarpų. Lietuviškame tekste sakinio dalims skirti naudok tik vidutinį brūkšnį ` – ` su tarpais.
+- **Antraštės (*Sentence case*):** antraštėse didžiąja raide rašyk tik pirmą žodį ir tikrinius vardus (*Duomenų valdysenos architektūra*, ne *Duomenų Valdysenos Architektūra*).
 - **Dažnos rašybos klaidos:** *vis dėlto* (du žodžiai), *iš tikrųjų*, *iš naujo*, *grįžti*, *siųsti*, *tęsti*, *įgyvendinti*.
 - **Didžiosios raidės ir kabutės:** oficialių įstaigų pavadinimuose – tik pirmas žodis ir tikriniai vardai (*Vilniaus universitetas*), simboliniuose pavadinimuose – didžioji raidė ir lietuviškos kabutės (*projektas „Atvira mokykla“*).
 - **Skaičiai, procentai, vienetai ir intervalai:**
@@ -36,6 +39,10 @@ Konsoliduota iš `Darth-Carrotpie/language-skill-LT` (gramatikos ir rašybos san
   - tarpą dėk prieš `%`, `‰`, `°C`, `€` ir matavimo vienetus (`50 %`, `10 ms`, `−5 °C`), bet kampo laipsnius rašyk be tarpo (`90°`);
   - keturženklius ir didesnius skaičius (išskyrus metus ir identifikatorius) skirk tarpu (`10 000`, `2 458 €`, ne `10,000`);
   - skaičių ir vieno žodžio intervalus rašyk su brūkšniu be tarpų (`1–2`, `15–20 %`, `§ 33–38`, *sausio–kovo*, *Vilnius–Kaunas*), o kelių žodžių intervalus – su tarpais (*2025 m. sausio 1 d. – 2026 m. gruodžio 31 d.*).
+- **Datos, laikas ir santrumpos:**
+  - lentelėse, metaduomenyse ir techninėse ataskaitose tinka ISO data `2026-12-18`, o rišliame tekste ir oficialiuose raštuose – `2026 m. gruodžio 18 d.`;
+  - laiką dokumente rašyk nuosekliai vienu formatu (`14.30 val.` arba `14:30`);
+  - dažnos santrumpos: `pvz.,`, `t. y.`, `kt.`, `mln.`, `tūkst.` (su taškais, išskyrus `mln.` vs. `tūkst.` – pagal VLKK `mln.` ir `mlrd.` su tašku nebūtina, bet nuosekliai; `t. y.` su tarpu po pirmo taško).
 
 ## 5. Dažniausios LLM kalkės ir kanceliaritai (vengti → geriau)
 
@@ -53,3 +60,9 @@ Konsoliduota iš `Darth-Carrotpie/language-skill-LT` (gramatikos ir rašybos san
 | *peržiūrėti žemiau esančią lentelę* | *žr. toliau pateiktą lentelę* |
 | *tikslu* (*tikslu patikrinti*) | *siekiant patikrinti*, *kad patikrintume* |
 | *kaip taisyklė* | *paprastai*, *dažniausiai* |
+| *paskutinė versija* (turint omenyje naujausią) | *naujausia versija*, *dabartinė versija* |
+| *raktinis veiksnys / žodis* | *esminis veiksnys*, *pagrindinis / reikšminis žodis* |
+| *svarbu pažymėti, kad...* / *verta paminėti, kad...* | praleisti tuščią įžangą ir eiti tiesiai prie fakto |
+| *iššūkis* (vietoje *problemos* ar *kliūties*) | *problema*, *kliūtis*, *uždavinys* |
+| *per paskutinius metus* | *pastaraisiais metais* |
+| *šis sprendimas leidžia naudotojui...* | *naudotojas gali...* (arba tiesus veiksmažodis) |
